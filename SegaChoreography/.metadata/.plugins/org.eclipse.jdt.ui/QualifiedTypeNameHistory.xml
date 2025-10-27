@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="org.junit.jupiter.api.extension.ExtendWith"/>
+    <fullyQualifiedTypeName name="org.springframework.test.context.junit.jupiter.SpringExtension"/>
+    <fullyQualifiedTypeName name="org.springframework.test.context.ContextConfiguration"/>
+    <fullyQualifiedTypeName name="org.springframework.boot.autoconfigure.jdbc.metadata.DataSourcePoolMetadataProvidersConfiguration"/>
+    <fullyQualifiedTypeName name="com.eazybytes.common.CommonApplicationTests"/>
+    <fullyQualifiedTypeName name="com.eazybytes.cards.service.ICardsService"/>
+    <fullyQualifiedTypeName name="com.eazybytes.cards.exception.ResourceNotFoundException"/>
+    <fullyQualifiedTypeName name="com.eazybytes.loans.service.ILoansService"/>
+    <fullyQualifiedTypeName name="org.springframework.transaction.interceptor.TransactionAspectSupport"/>
+    <fullyQualifiedTypeName name="org.springframework.context.annotation.Configuration"/>
+    <fullyQualifiedTypeName name="java.util.function.Consumer"/>
+    <fullyQualifiedTypeName name="com.eazybytes.customer.service.ICustomerService"/>
+    <fullyQualifiedTypeName name="com.eazybytes.customer.exception.ResourceNotFoundException"/>
+    <fullyQualifiedTypeName name="org.springframework.cloud.stream.function.StreamBridge"/>
+    <fullyQualifiedTypeName name="lombok.extern.slf4j.Slf4j"/>
+    <fullyQualifiedTypeName name="jakarta.transaction.Transactional"/>
+    <fullyQualifiedTypeName name="org.springframework.context.annotation.Bean"/>
+    <fullyQualifiedTypeName name="com.eazybytes.common.dto.MobileNumberUpdateDto"/>
+</qualifiedTypeNameHistroy>
