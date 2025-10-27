@@ -1,0 +1,5 @@
+package com.eazybytes.customer.controller;
+
+public class CustomerController {
+
+}

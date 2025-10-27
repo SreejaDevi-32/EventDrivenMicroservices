@@ -1,0 +1,5 @@
+package com.eazybytes.customer.service.impl;
+
+public class CustomerServiceImpl {
+
+}

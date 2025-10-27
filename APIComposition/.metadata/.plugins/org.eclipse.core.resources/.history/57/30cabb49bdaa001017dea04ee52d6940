@@ -1,0 +1,5 @@
+package com.eazybytes.gatewayserver.handler;
+
+public class CustomerCompositeHandler {
+
+}

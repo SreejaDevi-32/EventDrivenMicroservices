@@ -1,0 +1,20 @@
+1760640561766	Rename package 'com.eazybytes.cards'
+1760640582932	Rename package 'com.eazybytes.cards.audit'
+1760640603305	Rename package 'com.eazybytes.cards.constants'
+1760640616968	Rename package 'com.eazybytes.cards.controller'
+1760640633914	Rename package 'com.eazybytes.cards.dto'
+1760640647577	Rename package 'com.eazybytes.cards.entity'
+1760640664074	Rename package 'com.eazybytes.cards.exception'
+1760640682308	Rename package 'com.eazybytes.cards.mapper'
+1760640694278	Rename package 'com.eazybytes.cards.repository'
+1760640711514	Rename package 'com.eazybytes.cards.service'
+1760640726948	Rename package 'com.eazybytes.cards.service.impl'
+1760663037047	Rename type 'CardsConstants'
+1760663367563	Delete element
+1760663414010	Delete element
+1760663486929	Delete element
+1760713942472	Delete element
+1760713957703	Delete element
+1760714024431	Rename package 'com.eazybytes.customer.service.impl'
+1760714217818	Rename package 'com.eazybytes.cards'
+1760714250605	Delete element
